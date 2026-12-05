@@ -4,7 +4,7 @@ class Database {
     private $host = 'sql212.infinityfree.com'; // Busca tu "MySQL Hostname" en el panel
     private $dbname = 'if0_43608137_dblibreria'; // Tu "Database Name" (suele ser tu usuario + _dblibreria)
     private $user = 'if0_43608137'; // Tu "MySQL Username"
-    private $pass = 'KYv18t5tZZlFdRz'; // La contraseña que pusiste al crear la BD
+    private $pass = 'Colocar aqui tu contraseña'; // La contraseña que pusiste al crear la BD
     private $conn;
 
     public function __construct() {
