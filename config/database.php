@@ -1,10 +1,10 @@
 <?php
 class Database {
-    // DATOS PARA INFINITYFREE
-    private $host = 'sql212.infinityfree.com'; // Datos de "MySQL Hostname" en el panel
-    private $dbname = 'if0_43608137_dblibreria'; // Datos de "Database Name" 
-    private $user = 'if0_43608137'; // Datos de "MySQL Username"
-    private $pass = 'Coloca aqui tu contraseña'; // La contraseña que genera al crear la BD
+    // Archivo de ejemplo. Para usarlo, renómbralo a database.php y coloque sus credenciales.
+    private $host = 'TU_HOST_DE_INFINITYFREE';
+    private $dbname = 'TU_NOMBRE_DE_BASE_DE_DATOS';
+    private $user = 'TU_USUARIO';
+    private $pass = 'TU_CONTRASEÑA';
     private $conn;
 
     public function __construct() {
