@@ -1,6 +1,6 @@
 <?php
 class Database {
-    // ⚠️ CAMBIA ESTOS DATOS POR LOS DE INFINITYFREE
+    
     private $host = 'sql212.infinityfree.com'; // Busca tu "MySQL Hostname" en el panel
     private $dbname = 'if0_43608137_dblibreria'; // Tu "Database Name" (suele ser tu usuario + _dblibreria)
     private $user = 'if0_43608137'; // Tu "MySQL Username"
